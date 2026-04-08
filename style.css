@@ -1,0 +1,44 @@
+body {
+font-family: Arial;
+margin: 0;
+padding: 0;
+}
+
+header {
+background: linear-gradient(to right, #4facfe, #000000);
+color: white;
+text-align: center;
+padding: 200px;
+}
+
+section {
+padding: 10px;
+}
+
+ul li:hover {
+color: blue;
+}
+
+img {
+border-radius: 500%;
+box-shadow: 0 400px 100px rgba(0,0,0,0.2);
+}
+
+table {
+border-collapse: collapse;
+width: 50%;
+}
+
+table, th, td {
+border: 1px solid black;
+padding: 8px;
+}
+
+a:hover {
+color: red;
+}
+
+.dark {
+background: #121212;
+color: white;
+}
